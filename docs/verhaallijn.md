@@ -1,2 +1,4 @@
 De oorlog tussen Noxus en Ionia begint wanneer het machtige, militaire rijk Noxus het vreedzame eiland Ionia binnenvalt om zijn grondgebied uit te breiden. De Ioniërs proberen hun thuisland te beschermen met behulp van hun spirituele krachten en vechtkunsten. Aanvankelijk worden ze overrompeld door het grote Noxische leger. Maar onder leiding van verschillende krijgers en leiders beginnen de Ioniërs zich te verzetten tegen de indringers.
 
+Irelia wordt een belangrijke leider van het verzet en weet de Noxiërs zware verliezen toe te brengen. Uiteindelijk trekt Noxus zich grotendeels terug nadat Swain de macht overneemt. Ionia is bevrijd, maar de oorlog heeft diepe wonden achtergelaten. Niet iedereen is het eens over hoe het land verder moet: sommigen willen vrede, anderen willen sterker worden om toekomstige aanvallen te voorkomen.
+
