@@ -1,0 +1,2 @@
+De oorlog tussen Noxus en Ionia begint wanneer het machtige, militaire rijk Noxus het vreedzame eiland Ionia binnenvalt om zijn grondgebied uit te breiden. De Ioniërs proberen hun thuisland te beschermen met behulp van hun spirituele krachten en vechtkunsten. Aanvankelijk worden ze overrompeld door het grote Noxische leger. Maar onder leiding van verschillende krijgers en leiders beginnen de Ioniërs zich te verzetten tegen de indringers.
+
