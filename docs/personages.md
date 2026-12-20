@@ -6,6 +6,6 @@ Vervang de drie regels met `VUL AAN` door echte personages, en vul de tabel verd
 
 | Naam | Rol | Eerste verschijning | Status |
 |---|---|---|---|
-| VUL AAN | VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN | VUL AAN |
-| VUL AAN | VUL AAN | VUL AAN | VUL AAN |
+| Zed | Assassin | 2012 | levend |
+| Katarina | Assassin | 2009 | levend |
+| Kassadin | Assassin | 2009 | wetenschappelijk dood verklaard |
